@@ -1,11 +1,11 @@
 {
-  "current": "4.4.5",
-  "previous_1": "4.4.4",
-  "previous_2": "4.4.2",
-  "last_checked": "2026-12-29",
+  "current": "4.4.6",
+  "previous_1": "4.4.5",
+  "previous_2": "4.4.3",
+  "last_checked": "2026-12-30",
   "test_status": {
-    "4.4.5": "failing",
-    "4.4.4": "pending",
-    "4.4.2": "pending"
+    "4.4.6": "pending",
+    "4.4.5": "pending",
+    "4.4.3": "pending"
   }
 }
